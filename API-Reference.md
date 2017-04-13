@@ -5,7 +5,7 @@
 All the examples shown below assume the service has been injected as:
 
 ```javascript
-constructor(private notif: NotifService) {}
+constructor(private notyf: NotyfService) {}
 ```
 
 ### `alert`
@@ -19,7 +19,7 @@ message | `string` | N/A | Message displayed in the toast
 ##### Example
 
 ```javascript
-this.notif.alert('Cannot process the request at this moment')
+this.notyf.alert('Cannot process the request at this moment')
 ```
 
 ### `success`
@@ -33,7 +33,7 @@ message | `string` | N/A | Message displayed in the toast
 ##### Example
 
 ```javascript
-this.notif.success('Package succesfully registered')
+this.notyf.success('Package succesfully registered')
 ```
 
 ### `info`
@@ -46,5 +46,5 @@ message | `string` | N/A | Message displayed in the toast
 ##### Example
 
 ```javascript
-this.notif.info('Remember to save changes before leaving')
+this.notyf.info('Remember to save changes before leaving')
 ```
